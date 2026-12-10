@@ -4,7 +4,6 @@
 
 - 网站：https://fus4in.github.io/
 - GitHub：https://github.com/fus4in
-- 头像：`assets/ui/avatar.jpg`（Mingginyu《그것도 아니더라고》的原始封面；未修改图像。）
 
 ## 1. 主要文件
 
